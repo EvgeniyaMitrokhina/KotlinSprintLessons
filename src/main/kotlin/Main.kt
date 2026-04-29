@@ -4,17 +4,15 @@ package org.example
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
 
-    var timeOfDay = "Добрый день"
     val userName = "Евгения"
 
-    val greetingDay = "$timeOfDay, $userName!"
+    var greeting = "Добрый день, $userName!"
 
-    timeOfDay = "Добрый вечер"
+    println(greeting)
 
-    val greetingEvening = "$timeOfDay, $userName!"
+    greeting = "Добрый вечер, $userName!"
 
-    println(greetingDay)
-    println(greetingEvening)
+    println(greeting)
 
 
 }
