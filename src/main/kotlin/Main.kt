@@ -3,5 +3,20 @@ package org.example
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
-   
+
+    val number = 5
+
+    println(
+        """
+        |$number * 1 = ${number * 1}
+        |$number * 2 = ${number * 2} 
+        |$number * 3 = ${number * 3}
+        |$number * 4 = ${number * 4}
+        |$number * 5 = ${number * 5}
+        |$number * 6 = ${number * 6}
+        |$number * 7 = ${number * 7}
+        |$number * 8 = ${number * 8}
+        |$number * 9 = ${number * 9}
+        |$number * 10 = ${number * 10}
+        """.trimMargin())
 }
