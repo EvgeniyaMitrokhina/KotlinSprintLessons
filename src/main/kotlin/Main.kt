@@ -5,13 +5,15 @@ package org.example
 fun main() {
 
     val firstName = "Татьяна"
-    val lastName = "Андреева"
+    var lastName = "Андреева"
     val fatherName = "Сергеевна"
-    val age = 20
-    val newLastName = "Сидорова"
-    val newAge = 22
+    var age = 20
 
     println("$lastName $firstName $fatherName, $age")
-    println("$newLastName $firstName $fatherName, $newAge")
+
+    lastName = "Сидорова"
+    age = 22
+
+    println("$lastName $firstName $fatherName, $age")
 
 }
